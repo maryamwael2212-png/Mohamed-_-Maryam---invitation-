@@ -3,53 +3,110 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>محمد & مريم</title>
+<title>محمد ♥ مريم</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600&display=swap');
-body{margin:0;background:#F7F5F0;font-family:'Cairo',sans-serif}
-.page{max-width:460px;margin:auto;background:#FFFEFB;min-height:100vh;padding:50px 35px;text-align:center;position:relative}
-.page:before{content:'';position:absolute;inset:15px;border:1px solid #C9A86A;pointer-events:none}
-.top{font-size:11px;letter-spacing:5px;color:#C9A86A;font-weight:600}
-.line{width:50px;height:1px;background:#C9A86A;margin:20px auto}
-h1{font-family:'Amiri',serif;font-weight:400;font-size:62px;line-height:1.3;margin:10px 0;color:#0A1633}
-.and{font-family:'Cairo',sans-serif;font-size:22px;color:#C9A86A;letter-spacing:8px}
-.date{margin:25px 0}
-.date b{font-size:30px;letter-spacing:2px;color:#0A1633}
-.date p{margin:5px 0;color:#888;font-size:14px}
-.info{font-size:15px;line-height:2;color:#555}
-#count{margin:25px 0;padding:15px 0;border-top:1px solid #E8E0D0;border-bottom:1px solid #E8E0D0;font-size:14px;letter-spacing:1px;color:#0A1633}
-a.btn{display:block;background:#0A1633;color:#fff;padding:15px;border-radius:0;text-decoration:none;font-size:15px;letter-spacing:1px;margin:12px 0}
-a.btn2{display:block;border:1px solid #0A1633;color:#0A1633;padding:15px;text-decoration:none;font-size:15px;letter-spacing:1px;margin:12px 0}
-.foot{font-size:12px;color:#aaa;margin-top:30px}
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;700&display=swap');
+*{box-sizing:border-box}
+body{margin:0;font-family:'Cairo',sans-serif;background:#F5EAD0;color:#5A4210;text-align:center}
+.page{max-width:480px;margin:auto;background:linear-gradient(#FFF9E8,#F5EAD0);min-height:100vh;padding:30px 20px;border:2px solid #C9A86A;outline:1px solid #C9A86A;outline-offset:-8px}
+h1{font-family:'Amiri',serif;font-size:58px;line-height:1.2;margin:5px 0;color:#9A741E}
+h2{font-family:'Amiri',serif;font-size:34px;color:#9A741E;margin:10px 0}
+.basmala{font-family:'Amiri',serif;font-size:26px;line-height:1.8}
+.line{width:120px;height:1px;background:#C9A86A;margin:18px auto;position:relative}
+.line:after{content:'✦';position:absolute;top:-10px;left:50%;background:#FFF9E8;padding:0 8px;color:#C9A86A}
+.envelope{width:100%;max-width:380px;height:170px;margin:25px auto;background:linear-gradient(#F9E6A8,#E8C86A);border:2px solid #A67C2E;position:relative;border-radius:4px;overflow:hidden}
+.envelope:before{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 48%,#A67C2E 49%,#A67C2E 50%,transparent 51%),linear-gradient(-115deg,transparent 48%,#A67C2E 49%,#A67C2E 50%,transparent 51%)}
+.seal{width:70px;height:70px;background:radial-gradient(#FFD700,#A67C2E);border-radius:50%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;font-family:serif;font-weight:700;color:#5A4210;border:2px solid #fff;font-size:20px}
+.btn{background:#9A741E;color:#fff;padding:15px 30px;border-radius:50px;border:3px double #fff;font-size:20px;font-weight:700;cursor:pointer;width:90%;margin:15px auto}
+.btn2{display:block;background:#9A741E;color:#fff;padding:14px;border-radius:8px;text-decoration:none;font-weight:700;margin:10px auto;width:85%}
+.btn3{display:block;border:1px solid #9A741E;color:#9A741E;padding:13px;border-radius:8px;text-decoration:none;font-weight:700;margin:10px auto;width:60%}
+.count{display:flex;gap:10px;justify-content:center;margin:15px 0}
+.count div{background:#FFF9E8;border:1px solid #C9A86A;border-radius:15px 15px 10px 10px;padding:12px 5px;width:75px}
+.count b{font-size:28px;display:block;color:#9A741E}
+.count span{font-size:13px;color:#888}
+.card{background:rgba(255,255,255,.6);border:1px solid #C9A86A;border-radius:15px;padding:18px;margin:15px 0}
+input,textarea{width:100%;padding:13px;border:1px solid #E0C98A;border-radius:10px;margin:8px 0;font-family:'Cairo';text-align:right;background:#fff}
+.dua{font-family:'Amiri',serif;font-size:24px;line-height:2}
+.hidden{display:none}
 </style>
 </head>
 <body>
-<div class="page">
-<div class="top">دعوة زفاف</div>
-<div class="line"></div>
-<h1>محمد</h1>
-<div class="and">&</div>
-<h1>مريم</h1>
-<div class="line"></div>
-<div class="date">
-<b>22 . 12 . 2026</b>
-<p>الثلاثاء &nbsp;|&nbsp; الساعة السابعة مساءً</p>
+<div class="page" id="cover">
+<p class="basmala">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ<br>دعوة عقد قران</p>
+<p>MOHAMED & MARYAM</p>
+<div class="envelope"><div class="seal">M&M</div></div>
+<button class="btn" onclick="openInv()">✦ &nbsp; فتح الدعوة &nbsp; ✦</button>
+<p>يسعدنا أن تشاركونا فرحتنا</p>
 </div>
-<p class="info">يشرفنا حضوركم لمشاركتنا<br>أجمل لحظات حياتنا</p>
-<div id="count"></div>
-<a class="btn" href="https://maps.google.com/?q=قاعة+الفرح" target="_blank">موقع القاعة</a>
-<a class="btn2" href="https://wa.me/201000000000?text=مبروك! سأحضر الفرح" target="_blank">تأكيد الحضور</a>
-<p class="foot">بكل حب &nbsp; محمد & مريم</p>
+
+<div class="page hidden" id="main">
+<p class="basmala">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ<br>وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً</p>
+<h2>دعوة عقد قران</h2>
+<h1>محمد<br>&<br>مريم</h1>
+<p><i>Mohamed & Maryam</i></p>
+<p class="dua">لم تكن صدفة، بل دعاءٌ مُستجابًا وبدايةُ كلِّ خير.</p>
+<p><b>الثلاثاء 22 ديسمبر 2026</b></p>
+<div class="line"></div>
+<h2>حين يصبح الدعاءُ قدرًا</h2>
+<p>وبين دعاءٍ في الخفاء، وقدرٍ جميلٍ من الله، تبدأ رحلتنا معًا. ندعوكم لمشاركتنا فرحة عقد قراننا، لتكونوا شهودًا على بداية حكايتنا وأجمل أيامنا.</p>
+<div class="line"></div>
+<h2>موعدنا يقترب</h2>
+<p>لحظات تفصلنا عن بداية حكايتنا</p>
+<div class="count">
+<div><b id="d">03</b><span>يوم</span></div>
+<div><b id="h">17</b><span>ساعة</span></div>
+<div><b id="m">02</b><span>دقيقة</span></div>
+<div><b id="s">50</b><span>ثانية</span></div>
 </div>
+<div class="line"></div>
+<h2>أين ومتى؟</h2>
+<div class="card">
+<p>📅</p>
+<p><b>الثلاثاء، 22 ديسمبر 2026</b><br>الساعة 8:00 مساءً - بتوقيت القاهرة</p>
+</div>
+<div class="card">
+<p>📍</p>
+<p><b>مسجد الغريب</b><br>مسجد الغريب بالسويس<br>السويس - مصر</p>
+</div>
+<a class="btn2" href="https://maps.google.com/?q=مسجد+الغريب+السويس" target="_blank">فتح الموقع على الخريطة ↗</a>
+<a class="btn3" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=عقد+قران+محمد+ومريم&dates=20261222T180000/20261222T210000&location=مسجد+الغريب+السويس" target="_blank">إضافة للتقويم</a>
+<div class="line"></div>
+<h2>تأكيد الحضور</h2>
+<p>يسعدنا أن نعرف إن كنتم ستشاركونا هذه اللحظة الجميلة.</p>
+<div class="card" style="text-align:right">
+<label>الاسم الكريم</label>
+<input id="name" placeholder="اكتب اسمك">
+<label>هل ستتمكن من الحضور؟</label><br>
+<label><input type="radio" name="a" checked> سأحضر بإذن الله</label> &nbsp;
+<label><input type="radio" name="a"> أعتذر عن الحضور</label><br>
+<label>كلمة للعروسين (اختياري)</label>
+<textarea id="msg" placeholder="دعوة من القلب أو تهنئة جميلة"></textarea>
+<a class="btn2" href="#" onclick="sendWA();return false;">إرسال الرد</a>
+</div>
+<div class="line"></div>
+<h2>دعوة من القلب</h2>
+<p class="dua">بارك الله لكما، وبارك عليكما، وجمع بينكما في خير.<br>اللهم اجعل بينهما مودةً ورحمةً وسكينة، وارزقهما حياةً عامرةً بالحب والرضا، وبارك لهما في أيامهما، واجمع قلبيهما على طاعتك، واكتب لهما من كل خير نصيبًا.</p>
+<p>نسألكم الدعاء لنا بالبركة والتوفيق</p>
+<div class="line"></div>
+<h2>ومن هنا تبدأ حكايتنا</h2>
+<p>على بركة الله نبدأ، وبالمودة نحيا، وبالرحمة نُكمل الطريق.</p>
+<h1 style="font-size:52px">M & M</h1>
+<p><i>The Beginning of Forever</i></p>
+<p>22 December 2026</p>
+<button class="btn3" onclick="shareInv()">مشاركة الدعوة</button>
+</div>
+
 <script>
-let t=new Date("2026-12-22T19:00:00").getTime();
-setInterval(()=>{
-let d=t-Date.now();
-let days=Math.floor(d/86400000);
-let h=Math.floor(d%86400000/3600000);
-let m=Math.floor(d%3600000/60000);
-document.getElementById("count").innerHTML="باقي "+days+" يوم &nbsp; • &nbsp; "+h+" ساعة &nbsp; • &nbsp; "+m+" دقيقة";
+function openInv(){document.getElementById('cover').classList.add('hidden');document.getElementById('main').classList.remove('hidden');window.scrollTo(0,0)}
+let t=new Date("2026-12-22T20:00:00").getTime();
+setInterval(()=>{let d=t-Date.now();if(d<0)d=0;
+document.getElementById('d').innerHTML=String(Math.floor(d/86400000)).padStart(2,'0');
+document.getElementById('h').innerHTML=String(Math.floor(d%86400000/3600000)).padStart(2,'0');
+document.getElementById('m').innerHTML=String(Math.floor(d%3600000/60000)).padStart(2,'0');
+document.getElementById('s').innerHTML=String(Math.floor(d%60000/1000)).padStart(2,'0');
 },1000);
+function sendWA(){let n=document.getElementById('name').value||'ضيف';let m=document.getElementById('msg').value||'';window.open('https://wa.me/201000000000?text='+encodeURIComponent('أنا '+n+' - سأحضر بإذن الله - '+m))}
+function shareInv(){let u=location.href;if(navigator.share){navigator.share({title:'دعوة عقد قران محمد ومريم',url:u})}else{prompt('انسخ لينك الدعوة',u)}}
 </script>
 </body>
 </html>
